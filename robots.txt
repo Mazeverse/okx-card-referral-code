@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://okx-card-referral-code.vercel.app/sitemap.xml
